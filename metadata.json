@@ -1,0 +1,6 @@
+{
+  "name": "Weather Intelligence",
+  "description": "A minimalist, responsive weather application featuring real-time insights, multi-city geocoding search, 7-day forecasts, 15-day historical trend charts, extreme weather smart alerts, and an activity planner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
